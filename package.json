@@ -34,7 +34,7 @@
     "framer-motion": "^12.38.0",
     "globals": "^17.6.0",
     "lucide-react": "^1.16.0",
-    "postcss": "^8.5.14",
+    "postcss": "^8.5.34",
     "tailwindcss": "^4.3.0",
     "typescript": "~6.0.2",
     "typescript-eslint": "^8.59.2",
